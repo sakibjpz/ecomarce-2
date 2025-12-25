@@ -1,0 +1,403 @@
+/* ================= STICKY HEADER WRAPPER ================= */
+.sticky-header-wrapper {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+}
+
+/* ================= TOP HEADER ================= */
+.header-top {
+    background: #0b1c2d;
+    color: #fff;
+    font-size: 13px;
+    padding: 8px 0;
+}
+
+.header-top .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.header-top .top-left,
+.header-top .top-right {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.header-top span {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.header-top a {
+    color: #fff;
+    transition: color 0.2s;
+}
+
+.header-top a:hover {
+    color: #ff6600;
+}
+
+/* ================= MAIN HEADER ================= */
+.main-header {
+    background: linear-gradient(90deg, #08131f, #0b2a4a);
+    padding: 12px 0;
+    color: #fff;
+}
+
+.header-row {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* ================= HAMBURGER ================= */
+.hamburger {
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 24px;
+    padding: 8px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 40px;
+    transition: opacity 0.2s;
+}
+
+.hamburger:hover {
+    opacity: 0.8;
+}
+
+/* ================= LOGO ================= */
+.logo {
+    font-size: 18px;
+    font-weight: bold;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    white-space: nowrap;
+}
+
+.logo:hover {
+    color: #fff;
+}
+
+.logo i {
+    font-size: 22px;
+}
+
+/* ================= SEARCH BOX ================= */
+.search-box {
+    display: none;
+}
+
+/* ================= HEADER ACTIONS ================= */
+.header-actions {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Cart Icon (Mobile only) */
+.cart-icon {
+    position: relative;
+    color: #fff;
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+    padding: 8px;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.cart-icon:hover {
+    opacity: 0.8;
+    color: #fff;
+}
+
+.cart-icon .count {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background: #ff6600;
+    color: #fff;
+    font-size: 10px;
+    border-radius: 50%;
+    padding: 2px 5px;
+    min-width: 18px;
+    height: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    line-height: 1;
+}
+
+/* Cart Button (Desktop only) */
+.cart-btn {
+    background: #3b82f6;
+    padding: 10px 18px;
+    border-radius: 6px;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 500;
+    display: none;
+    align-items: center;
+    gap: 8px;
+    white-space: nowrap;
+    transition: background 0.3s;
+    border: none;
+    cursor: pointer;
+}
+
+.cart-btn:hover {
+    background: #2563eb;
+    color: #fff;
+}
+
+.cart-btn i {
+    font-size: 16px;
+}
+
+/* ================= DESKTOP NAV ================= */
+.desktop-nav {
+    background: #fff;
+    border-bottom: 1px solid #eee;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+    padding: 12px 0;
+    margin: 0;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.nav-menu::-webkit-scrollbar {
+    height: 4px;
+}
+
+.nav-menu::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+.nav-menu::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 4px;
+}
+
+.nav-menu li {
+    margin: 0;
+}
+
+.nav-menu a {
+    color: #333;
+    font-weight: 500;
+    font-size: 14px;
+    padding: 5px 0;
+    white-space: nowrap;
+    transition: color 0.2s;
+    display: inline-block;
+}
+
+.nav-menu a:hover,
+.nav-menu a.active {
+    color: #ff6600;
+    border-bottom: 2px solid #ff6600;
+}
+
+/* ================= MOBILE MENU ================= */
+.offcanvas {
+    width: 280px !important;
+}
+
+.offcanvas-header {
+    border-bottom: 1px solid #eee;
+    padding: 15px 20px;
+}
+
+.offcanvas-header h5 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.offcanvas-body {
+    padding: 20px;
+}
+
+.mobile-search {
+    margin-bottom: 20px;
+}
+
+.mobile-search input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+    outline: none;
+}
+
+.mobile-search input:focus {
+    border-color: #3b82f6;
+}
+
+.mobile-nav {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.mobile-nav li {
+    margin-bottom: 2px;
+}
+
+.mobile-nav a {
+    display: block;
+    padding: 12px 15px;
+    color: #333;
+    border-radius: 6px;
+    transition: all 0.2s;
+}
+
+.mobile-nav a:hover,
+.mobile-nav a.active {
+    background: #f0f7ff;
+    color: #ff6600;
+}
+
+/* ================= RESPONSIVE BREAKPOINTS ================= */
+
+/* Desktop (768px and up) */
+@media (min-width: 768px) {
+    .header-top {
+        display: block !important;
+    }
+
+    .main-header {
+        padding: 15px 0;
+    }
+
+    .header-row {
+        gap: 20px;
+    }
+
+    .hamburger {
+        display: none !important;
+    }
+
+    .logo {
+        font-size: 24px;
+        margin-right: 10px;
+    }
+
+    .logo i {
+        font-size: 26px;
+    }
+
+    .search-box {
+        display: flex !important;
+        flex: 1;
+        max-width: 500px;
+    }
+
+    .search-box input {
+        flex: 1;
+        padding: 11px 15px;
+        border: none;
+        border-radius: 4px 0 0 4px;
+        outline: none;
+        font-size: 14px;
+         background: #fff;
+        color: #333;
+    }
+
+    .search-box button {
+        padding: 0 20px;
+        background: #ff6600;
+        border: none;
+        border-radius: 0 4px 4px 0;
+        color: #fff;
+        cursor: pointer;
+        transition: background 0.2s;
+    }
+
+    .search-box button:hover {
+        background: #e55a00;
+    }
+
+    .cart-icon {
+        display: none !important;
+    }
+
+    .cart-btn {
+        display: flex !important;
+    }
+
+    .desktop-nav {
+        display: block !important;
+    }
+}
+
+@media (min-width: 992px) {
+    .logo {
+        margin-right: 20px;
+    }
+
+    .search-box {
+        max-width: 600px;
+    }
+
+    .nav-menu {
+        gap: 30px;
+    }
+}
+
+@media (min-width: 1200px) {
+    .header-top {
+        font-size: 14px;
+    }
+
+    .nav-menu {
+        gap: 35px;
+    }
+
+    .nav-menu a {
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 374px) {
+    .logo {
+        font-size: 16px;
+    }
+
+    .logo i {
+        font-size: 18px;
+    }
+
+    .cart-icon {
+        font-size: 20px;
+    }
+
+    .hamburger {
+        font-size: 20px;
+    }
+
+    .header-actions {
+        gap: 10px;
+    }
+}

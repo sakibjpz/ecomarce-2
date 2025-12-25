@@ -1,0 +1,185 @@
+/* ================= BANNER SECTION ================= */
+.banner-section {
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+.banner-container {
+    display: flex;
+    gap: 15px;
+    height: 450px;
+}
+
+/* Main Banner (70% width) */
+.main-banner {
+    flex: 7;
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    background: #f0f0f0;
+}
+
+/* Side Banners (30% width) */
+.side-banners {
+    flex: 3;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.side-banner {
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    flex: 1;
+    background: #f0f0f0;
+}
+
+.side-banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.banner-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.7), transparent);
+    padding: 15px;
+    color: white;
+}
+
+.banner-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.banner-subtitle {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+/* Slider Styles */
+.banner-slider {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.banner-slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+}
+
+.banner-slide.active {
+    opacity: 1;
+}
+
+.banner-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* ================= RESPONSIVE BREAKPOINTS ================= */
+
+/* Small Mobile (up to 575px) */
+@media (max-width: 575px) {
+    .banner-container {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .main-banner {
+        height: 250px;
+    }
+
+    .side-banners {
+        flex-direction: row;
+        height: 150px;
+    }
+
+    .side-banner {
+        height: 150px;
+    }
+
+    .banner-overlay {
+        padding: 10px;
+    }
+
+    .banner-title {
+        font-size: 14px;
+    }
+
+    .banner-subtitle {
+        font-size: 12px;
+    }
+}
+
+/* Tablets (576px to 767px) */
+@media (min-width: 576px) and (max-width: 767px) {
+    .banner-container {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .main-banner {
+        height: 300px;
+    }
+
+    .side-banners {
+        flex-direction: row;
+        height: 180px;
+    }
+
+    .side-banner {
+        height: 180px;
+    }
+}
+
+/* Desktop (768px and up) */
+@media (min-width: 768px) {
+    .banner-container {
+        height: 400px;
+    }
+}
+
+/* Large Desktop (992px and up) */
+@media (min-width: 992px) {
+    .banner-container {
+        height: 450px;
+    }
+}
+
+/* Extra Large Desktop (1200px and up) */
+@media (min-width: 1200px) {
+    .banner-container {
+        height: 500px;
+    }
+}
+
+/* Very Small Mobile (up to 374px) */
+@media (max-width: 374px) {
+    .main-banner {
+        height: 200px;
+    }
+
+    .side-banners {
+        height: 120px;
+    }
+
+    .side-banner {
+        height: 120px;
+    }
+}
